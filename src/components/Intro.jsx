@@ -16,12 +16,12 @@ function Intro() {
     })
     const scale = useTransform(scrollYProgress, [0, 1], [0.2, 1.3])
   return (
-  <div ref={globeRef} className="relative w-full min-h-screen pt-[10vh] overflow-clip">
+  <div ref={globeRef} className="relative w-full min-h-screen pt-[2vh] overflow-clip">
   <motion.div
     style={{ scale}}
     className="bg-slate-400   "
   >
-    <img src={globe.src} className="mx-auto absolute left-1/2 top-[40vh] -translate-x-1/2 object-cove w-[400px]" alt="Globe" />
+    <img src={globe.src} className="mx-auto opacity-[.4] absolute left-1/2 top-[40vh] -translate-x-1/2 object-cove w-[400px]" alt="Globe" />
   </motion.div>
 
  <div className='w-full bg-[#8fb355 p-4 '>

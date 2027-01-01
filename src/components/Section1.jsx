@@ -46,7 +46,7 @@ function Section1({preLoaderOut}) {
            </h2>
            </div>
            {/* second part */}
-          <div className='row col-start-2 col-span-5 bg-red-500 lg:col-span-3 order-1 lg:order-2 flex justify-end flex-col'>
+          <div className='row col-start-2 col-span-5 lg:col-span-3 order-1 lg:order-2 flex justify-end flex-col'>
             <p className={'text-para leading-[1.6]  font-body text-left mb-4 text-brand-white'}>
               <span className='bg-brand-accent  p-[4px] mr-1 rounded-lg font-custom'>SM&B Multiservice</span> 
               -We deliver integrated building, engineering and infrastructure solutions designed to create lasting value. Turning ambitious ideas into enduring results.

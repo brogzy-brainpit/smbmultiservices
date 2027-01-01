@@ -22,7 +22,7 @@ export default function index() {
                           exit="exit"
                         >
                             {/* <Magnetic> */}
-                                <Link  href={href} className='font-custom text-left text-heading cursor-pointer text-white'>
+                                <Link  href={href} className='font-custom2 text-left text-heading2 uppercase cursor-pointer text-white'>
                                 {title}
                             </Link>
                             {/* </Magnetic> */}
@@ -44,7 +44,7 @@ export default function index() {
                             animate="enter"
                             exit="exit"
                             key={`f_${i}`} 
-                            className='font-normal text- cursor-pointer text-neutral-800'
+                            className='font-normal text-para font-custom2 cursor-pointer text-neutral-800'
                         >
                             {title}
                         </motion.a>

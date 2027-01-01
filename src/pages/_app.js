@@ -10,6 +10,7 @@ import "../styles/embla.css";
 import "../styles/menu.css";
 import Footer from "@/components/Footer";
 import localFont from "next/font/local";
+import SEO from "@/components/SEO";
 
 const Sans = DM_Sans({
   subsets: ["latin"],
@@ -106,7 +107,7 @@ export default function MyApp({ Component, pageProps }) {
 </motion.div>
      </div>
 
-
+        <SEO/>
         <Component {...pageProps} />
         <Footer />
       </div>

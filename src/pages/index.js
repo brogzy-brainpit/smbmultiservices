@@ -12,6 +12,7 @@ import Intro from '@/components/Intro';
 import MatterJS from '@/components/MatterJS';
 import CTA from '@/components/CTA';
 import Packages from '@/components/Packages';
+import OrganizationSchema from '@/components/OrganizationSchema';
 
 function PageContent() {
    const [isLoading,setIsLoading]=useState(true)
@@ -29,8 +30,9 @@ function PageContent() {
     return ()=>clearTimeout(timer)
   },[])
   return (
+    <>
+<OrganizationSchema/>
     <SmoothScroll>
-
     {/* <AnimatePresence initial={false} mode="wait" onExitComplete={()=>{setPreLoaderOut(true)}}>
     {isLoading &&  <Preloader key={'preloader'}/>}
      <Preloader key={'preloader'}/>
@@ -49,8 +51,7 @@ function PageContent() {
         
 
     </SmoothScroll>
-           
-    
+    </>
   );
 }
 

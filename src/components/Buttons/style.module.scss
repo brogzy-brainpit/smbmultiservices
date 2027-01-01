@@ -29,6 +29,7 @@
             &:hover{
                 .perspectiveText{
                     transform: rotateX(90deg);
+        
                     p{
                         &:nth-of-type(1){
                             transform: translateY(-100%);

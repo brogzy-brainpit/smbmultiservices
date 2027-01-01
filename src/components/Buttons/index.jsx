@@ -28,7 +28,7 @@ export default function Button({isActive, toggleMenu}) {
 
 function PerspectiveText({label}) {
     return (    
-        <div className={styles.perspectiveText}>
+    <div className={`font-custom2 text-para ${styles.perspectiveText}`}>
             <p className='font-normal text-neutral-800'>{label}</p>
             <p className='font-normal text-neutral-800'>{label}</p>
         </div>

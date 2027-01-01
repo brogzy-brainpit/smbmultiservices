@@ -28,10 +28,10 @@ function Header() {
     <div className={` --header-height fixed w-full z-40 transition-transform duration-500 ease-in-out ${!isScrollingUp && isScrolled?'-translate-y-full':'translate-y-0'}`}>
   
   <header className={` transition-all duration-500 ease-in-out border-b ${isScrolled?"backdrop-blur-lg shadow-lg border-transparent max-h-[60px]":"bg-transparent border-transparent"}`}>
-<div className='container mx-auto w-full'>
+<div className=' w-full'>
 <div className={`block w-full text-center relative transition-all duration-300 ease-in-out px-4 ${isScrolled?"py-4":"py-[20px] md:py-[40px]"}`}>
-<div className='flex justify-between  relative w-full'>
-    <Link prefetch href={"/"} className='text-center font-custom text-2xl inline-block tracking-normal'>
+<div className='flex justify-between items-center relative w-full'>
+    <Link prefetch href={"/"} className='text-center self-start font-custom text-2xl inline-block tracking-normal'>
 {/* <h1 className='my-0 text-center text-white'  > 
    Logo
 </h1> */}

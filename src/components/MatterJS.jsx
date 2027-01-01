@@ -78,7 +78,7 @@ export default function MatterJS({children,inView}) {
       el.style.pointerEvents = "none";
       container.appendChild(el);
 
-      const radius = isTabletOrMobile?40:50;
+      const radius = isTabletOrMobile?30:50;
 
       const body = Matter.Bodies.circle(
         Math.random() * (window.innerWidth - radius * 2) + radius,

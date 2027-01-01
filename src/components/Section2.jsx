@@ -41,7 +41,7 @@ function Section2() {
     <div className='bg-brand-accent min-h-[50v '>
       <Section>
 
-      <GridColumn gridLines className={"mb-20"}>
+      <GridColumn className={"mb-20"}>
       <div className='mb-10 col-span-6'>
         <h2 className='font-custom leading-none text-brand-white uppercase text-heading1'>
           <SlideUpText delay={0.05} initialDelay={.1} once={false} gap='12px'
@@ -54,7 +54,7 @@ function Section2() {
           {/* <span className='font-custom2 opacity-[.4]'>(04)</span> */}
           </h2>
       </div>
-      <div className='col-start-3 col-span-4 lg:col-span-6 lg:col-start-7 row-start-2'>
+      <div className='col-start-2 col-span-5 lg:col-span-6 lg:col-start-7 row-start-2'>
         <div className='text-brand-white font-body text-para'>
 
           <SlideUpText delay={0.002} initialDelay={.2} once={false} gap='10px'
@@ -102,7 +102,7 @@ const Double=({reverse,projects})=>{
   const firstImage= useRef(null)
   const secondImage= useRef(null)
   return (
-    <div ref={scope}  onMouseMove={manageMouseMove}  className={`${reverse?'lg:flex-row-reverse':''} gap-3 flex flex-col lg:flex-row  min-h-[55vh]  lg:h-[48vw]`}>
+    <div ref={scope}  onMouseMove={manageMouseMove}  className={`${reverse?'lg:flex-row-reverse':''} gap-3 flex flex-col lg:flex-row  min-h-[65vh]  lg:h-[48vw]`}>
       <div ref={firstImage} className='w-[66.66%] bg-pink600 self-start lg:self-start justify-start lg:justify-start'>
       <div className='relative pb-[66.66%]'>
            <Image fill={true} className='object-cover' src={projects[0].src}/>

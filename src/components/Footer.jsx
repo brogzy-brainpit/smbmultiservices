@@ -53,7 +53,7 @@ function Footer() {
                     <p className='font-body text-sm capitalize '>Feedback </p>
                     <p className='font-body text-sm capitalize '>accessibility </p>
                 </div> */}
-                  <div className="flex flex-col gap-4 col-span-4 bg-red-700">
+                  <div className="flex flex-col gap-4 col-span-4 bgred-700">
                     <h4 className='font-body font-bold text-para capitalize'>get in touch</h4>
                     <p className='font-body text-sm '>
                         plot 404A, <br/>

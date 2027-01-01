@@ -24,7 +24,7 @@ function Intro() {
     <img src={globe.src} className="mx-auto opacity-[.4] absolute left-1/2 top-[40vh] -translate-x-1/2 object-cove w-[400px]" alt="Globe" />
   </motion.div>
 
- <div className='w-full bg-[#8fb355 p-4 '>
+ <div className='w-full bg-[#8fb355 p- '>
      <InfiniteScrollX className={'font-custom pr-[50px] text-[68px] leading-[58px] md:text-[120px] md:leading-[78px] lg:text-[154px] lg:leading-[118px] uppercase'} text={'Building Today. Engineering Tomorrow - '}/>
  </div>
 <Section className={"w-full"}>
@@ -56,7 +56,7 @@ function Intro() {
   </div>
 
 
-  <div className='col-span-full lg:col-span-6 flex items-start gap-8 flex-col px-4 py-8'>
+  <div className='col-span-full lg:col-span-6 flex items-start gap-8 flex-col px4 py-8'>
  <OurNumbers/>
   </div>
 

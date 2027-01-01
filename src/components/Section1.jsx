@@ -34,8 +34,8 @@ function Section1({preLoaderOut}) {
   <div class="custom-gradient pointer-events-none absolute left-0 top-0 z-30 h-full w-full animate-pan-overlay opacity-5">
      </div>
  <Section padding={false} className={'relative px-5 pb-5 pt-40 lg:pt-28 z-[1] h-full  w-full'} >
-          <GridColumn className={'h-full'}>
-           <div className='col-span-full lg:col-span-9 flex justify-end flex-col'>
+          <GridColumn gridLines className={'h-full'}>
+            <div className='col-span-full lg:col-span-9 order-2 lg:order-1 flex justify-end flex-col'>
              <p 
     className={'uppercase mb-4 text-white text-[20px] leading-[20px] md:text-[40px] md:leading-[48px] lg:text-[54px] lg:leading-[48px] font-custom2 transition-all duration-200 ease-in-out'}
      text="A short journey into" >ENGINEERING · CONSTRUCTION · DEVELOPMENT</p>
@@ -45,7 +45,8 @@ function Section1({preLoaderOut}) {
            {/* text={"Reclaim Your Strength With Expert Theraphy"}/> */}
            </h2>
            </div>
-           <div className='col-span-5 lg:col-span-3 flex justify-end flex-col'>
+           {/* second part */}
+          <div className='row col-start-2 col-span-5 bg-red-500 lg:col-span-3 order-1 lg:order-2 flex justify-end flex-col'>
             <p className={'text-para leading-[1.6]  font-body text-left mb-4 text-brand-white'}>
               <span className='bg-brand-accent  p-[4px] mr-1 rounded-lg font-custom'>SM&B Multiservice</span> 
               -We deliver integrated building, engineering and infrastructure solutions designed to create lasting value. Turning ambitious ideas into enduring results.

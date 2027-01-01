@@ -13,11 +13,11 @@ function Footer() {
                    <div className="flex flex-col gap-4 mb-5">
                     <div className=" flex gap-2">
                         <Mail height={20} width={20} /> 
-                        <h2>info@antondetailing.com</h2>
+                        <h2>mustg54@gmail.com</h2>
                     </div> 
                     <div className=" flex gap-2">
                         <PhoneCall height={20} width={20} /> 
-                        <h2>info@antondetailing.com</h2>
+                        <h2>08033771734</h2>
                     </div> 
                     
                   
@@ -47,18 +47,21 @@ function Footer() {
                     <p className='font-body text-sm capitalize '>subscribe us </p>
                     <p className='font-body text-sm capitalize '>FAQ </p>
                 </div>
-                 <div className="flex flex-col gap-4 col-span-2 ">
+                 {/* <div className="flex flex-col gap-4 col-span-2 ">
                     <h4 className='font-body font-bold text-para capitalize'>support</h4>
                     <p className='font-body text-sm capitalize '>support centre </p>
                     <p className='font-body text-sm capitalize '>Feedback </p>
                     <p className='font-body text-sm capitalize '>accessibility </p>
-                </div>
-                  <div className="flex flex-col gap-4 col-span-2">
+                </div> */}
+                  <div className="flex flex-col gap-4 col-span-4 bg-red-700">
                     <h4 className='font-body font-bold text-para capitalize'>get in touch</h4>
                     <p className='font-body text-sm '>
-                        4517 Washington ave. <br/>
-                        Manchester, <br/>
-                        Kentucky 39495
+                        plot 404A, <br/>
+                        Abubakar Gumi Road,<br/>
+                        No 140 Diamond Street,<br/>
+                        Mab Global Estate,<br/>
+                        Gwarimpa,<br/>
+                        Abuja - Nigeria.
                         </p>
                 </div>
             </GridColumn>

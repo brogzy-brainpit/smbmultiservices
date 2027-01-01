@@ -24,7 +24,7 @@ const fullDetailPackages = [
     name: "Engineering Solutions",
     badge: "Most Popular",
     recommended: true,
-    image: "/smbassets/portfolio/15.jpeg",
+    image: "/smbassets/portfolio/47.jpeg",
     included: [
       "Civil Works & Infrastructure",
       "Real Estate",

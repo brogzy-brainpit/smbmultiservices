@@ -102,7 +102,7 @@ const Double=({reverse,projects})=>{
   const firstImage= useRef(null)
   const secondImage= useRef(null)
   return (
-    <div ref={scope}  onMouseMove={manageMouseMove}  className={`${reverse?'lg:flex-row-reverse':''} gap-3 flex flex-col lg:flex-row  min-h-[85vh]  lg:h-[48vw]`}>
+    <div ref={scope}  onMouseMove={manageMouseMove}  className={`${reverse?'lg:flex-row-reverse':''} gap-3 flex flex-col lg:flex-row  min-h-[55vh]  lg:h-[48vw]`}>
       <div ref={firstImage} className='w-[66.66%] bg-pink600 self-start lg:self-start justify-start lg:justify-start'>
       <div className='relative pb-[66.66%]'>
            <Image fill={true} className='object-cover' src={projects[0].src}/>
